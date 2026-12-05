@@ -1,0 +1,6 @@
+{
+  "name": "11toAI Studio",
+  "description": "Professional AI development platform to create, train, fine-tune, evaluate, and export custom AI models from the browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
